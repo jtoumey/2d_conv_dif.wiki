@@ -1,4 +1,4 @@
-# Overview
+## Program Overview
 
 To solve the governing equations involved in this problem, the software takes the following steps.
 
@@ -9,6 +9,8 @@ To solve the governing equations involved in this problem, the software takes th
 5. Assemble the coefficient matrix *Ax = b*.
 6. Solve the system iteratively to the desired tolerances.
 7. Write output files that you may use for visualization.
+
+## Theory Overview
 
 Converting the governing equations from continuum form to discrete form requires several steps of derivations. The theory documentation (*theory.pdf*; raw * *.tex* form in [`2d_conv_dif/doc`](https://github.com/jtoumey/2d_conv_dif/tree/master/doc)) includes much more detail. The general process, however, is as follows.
 
