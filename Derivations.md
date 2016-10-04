@@ -1,1 +1,1 @@
-# Sample Derivations
+Please refer to the theory documentation for complete derivations. It is much easier to express the formulations with a proper typesetting package.
